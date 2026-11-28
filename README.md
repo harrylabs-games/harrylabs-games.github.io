@@ -28,15 +28,15 @@ When publishing, replace the repository contents with this folder so the old lan
    `harrylabs-games.github.io`.
 2. Copy the *contents* of this folder to the repo root (keep `.nojekyll`, `app-ads.txt` at the root) and push to `main`.
 3. Repo → Settings → Pages → Source: *Deploy from a branch*, branch `main`, folder `/ (root)`. Enable *Enforce HTTPS*.
-4. Check: `https://harrylabs-games.github.io/`, `/tubiluz/`, `/tubiluz/privacy/`, `/tubiluz/terms/` and `/app-ads.txt`.
+4. Check: `https://harrylabsgames.com/`, `/tubiluz/`, `/tubiluz/privacy/`, `/tubiluz/terms/` and `/app-ads.txt`.
 
 ## URLs for Play Console
 | Field | URL |
 |---|---|
-| Privacy policy (Tubiluz) | https://harrylabs-games.github.io/tubiluz/privacy/ |
-| Privacy policy (Gumbloc) | https://harrylabs-games.github.io/gumbloc/privacy/ |
-| Website (Store listing contact details) | https://harrylabs-games.github.io |
-| app-ads.txt (crawled by AdMob) | https://harrylabs-games.github.io/app-ads.txt |
+| Privacy policy (Tubiluz) | https://harrylabsgames.com/tubiluz/privacy/ |
+| Privacy policy (Gumbloc) | https://harrylabsgames.com/gumbloc/privacy/ |
+| Website (Store listing contact details) | https://harrylabsgames.com |
+| app-ads.txt (crawled by AdMob) | https://harrylabsgames.com/app-ads.txt |
 
 ## TODO before production
 - `app-ads.txt`: contains the AdMob line for publisher pub-4713647065181532.
