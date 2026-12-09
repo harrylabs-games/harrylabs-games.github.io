@@ -1,0 +1,1 @@
+<a class="play-badge" href="{{play_url}}&hl={{play_hl}}" rel="noopener noreferrer" target="_blank"><img src="{{prefix}}assets/badges/google-play-{{lang}}.png" alt="{{badge_alt}}" height="60" width="155"></a>

@@ -1,0 +1,1 @@
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"{{site_name}}","url":"{{base_url}}","email":"{{email}}","logo":"{{base_url}}/assets/brand/icon-512.png"}</script>

@@ -1,0 +1,19 @@
+{
+  "slug": "gumbloc",
+  "name": "Gumbloc",
+  "package": "com.harrylabs.gumbloc",
+  "status": "available",
+  "play_url": "https://play.google.com/store/apps/details?id=com.harrylabs.gumbloc",
+  "icon": "assets/games/gumbloc-icon.webp",
+  "feature": "assets/games/gumbloc-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "8×8 block puzzle: fit the pieces, clear lines, chain combos and beat the daily.",
+    "es": "Block puzzle 8×8: encaja piezas, borra líneas, haz combos y supera el reto.",
+    "pt-br": "Block puzzle 8×8: encaixe peças, limpe linhas, faça combos e vença o desafio.",
+    "de": "8×8-Blockpuzzle: Teile einsetzen, Reihen räumen, Combos und tägliche Challenge."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "HarryLabs Games",
+  "base_url": "https://harrylabsgames.com",
+  "email": "support@harrylabsgames.com",
+  "year": 2026,
+  "theme_color": "#0B0D1C",
+  "og_image": "assets/brand/og.webp",
+  "games": [
+    "tubiluz",
+    "gumbloc",
+    "arenaaces",
+    "wallmere"
+  ],
+  "langs": [
+    {
+      "code": "en",
+      "file": "index.html",
+      "html_lang": "en",
+      "hreflang": "en",
+      "legal_hreflang": "en",
+      "short": "EN",
+      "name": "English"
+    },
+    {
+      "code": "es",
+      "file": "es.html",
+      "html_lang": "es-419",
+      "hreflang": "es-419",
+      "legal_hreflang": "es",
+      "short": "ES",
+      "name": "Español"
+    },
+    {
+      "code": "pt-br",
+      "file": "pt-br.html",
+      "html_lang": "pt-BR",
+      "hreflang": "pt-BR",
+      "legal_hreflang": "pt",
+      "short": "PT",
+      "name": "Português"
+    },
+    {
+      "code": "de",
+      "file": "de.html",
+      "html_lang": "de",
+      "hreflang": "de",
+      "legal_hreflang": "de",
+      "short": "DE",
+      "name": "Deutsch"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "arenaaces",
+  "name": "Arena Aces",
+  "package": "com.harrylabsgames.arenaaces",
+  "status": "coming-soon",
+  "icon": "assets/games/arenaaces-icon.webp",
+  "feature": "assets/games/arenaaces-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "Arcade ship survivor: pilot a fighter, endure enemy waves and grow stronger each run.",
+    "es": "Supervivencia arcade con naves: pilota un caza, resiste oleadas y hazte más fuerte en cada partida.",
+    "pt-br": "Sobrevivência arcade com naves: pilote um caça, resista às ondas inimigas e fique mais forte a cada partida.",
+    "de": "Arcade-Schiffssurvival: steuere einen Jäger, halte Wellen stand und werde mit jedem Lauf stärker."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "wallmere",
+  "name": "Wallmere",
+  "package": "com.harrylabsgames.wallmere",
+  "status": "coming-soon",
+  "icon": "assets/games/wallmere-icon.webp",
+  "feature": "assets/games/wallmere-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "Tower defense roguelite: defend the castle, grow the village and come back stronger each run.",
+    "es": "Tower defense roguelite: defiende el castillo, haz crecer la aldea y vuelve más fuerte en cada partida.",
+    "pt-br": "Tower defense roguelite: defenda o castelo, faça a aldeia crescer e volte mais forte a cada partida.",
+    "de": "Tower-Defense-Roguelite: verteidige die Burg, lasse das Dorf wachsen und kehre nach jedem Kampf stärker zurück."
+  }
+}

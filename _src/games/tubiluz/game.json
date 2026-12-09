@@ -1,0 +1,19 @@
+{
+  "slug": "tubiluz",
+  "name": "Tubiluz",
+  "package": "com.harrylabs.tubiluz",
+  "status": "available",
+  "play_url": "https://play.google.com/store/apps/details?id=com.harrylabs.tubiluz",
+  "icon": "assets/games/tubiluz-icon.webp",
+  "feature": "assets/games/tubiluz-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "Color sort puzzle: balls in tubes, 200 levels, hints. Play offline.",
+    "es": "Puzzle de ordenar colores: bolas en tubos, 200 niveles. Sin internet.",
+    "pt-br": "Jogo de ordenar cores: bolinhas em tubos, 200 níveis. Sem internet.",
+    "de": "Farben sortieren: Kugel-Sortierspiel, 200 Level, Tipps. Ohne Internet."
+  }
+}
