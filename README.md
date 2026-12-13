@@ -7,16 +7,17 @@ The home page presents the studio and its games. Legal documents, `app-ads.txt` 
 | Path | Role |
 |---|---|
 | `/`, `/es.html`, `/pt-br.html`, `/de.html` | Studio home (English, Spanish, Portuguese, German) |
-| `/tubiluz/`, `/gumbloc/`, `/arenaaces/`, `/wallmere/` (and `es.html`, `pt-br.html`, `de.html`) | Game pages with one feature image and legal links |
+| `/tubiluz/`, `/gumbloc/`, `/arenaaces/`, `/wallmere/`, `/shrinkdown/` (and `es.html`, `pt-br.html`, `de.html`) | Game pages with one feature image and legal links |
 | `/tubiluz/privacy/` (+ `es.html`, `pt-br.html`, `de.html`) | Tubiluz privacy policy (Play Console and in-app link) |
 | `/tubiluz/terms/` (+ `es.html`, `pt-br.html`, `de.html`) | Tubiluz terms of use |
 | `/gumbloc/privacy/`, `/gumbloc/terms/` (same 4 languages) | Gumbloc legal pages |
 | `/arenaaces/privacy/`, `/arenaaces/terms/` (same 4 languages) | Arena Aces legal pages |
 | `/wallmere/privacy/`, `/wallmere/terms/` (same 4 languages) | Wallmere legal pages |
+| `/shrinkdown/privacy/`, `/shrinkdown/terms/` (same 4 languages) | Shrinkdown legal pages |
 | `/app-ads.txt` | Required by AdMob at the domain root |
 | `/404.html`, `/robots.txt`, `/CNAME` | Housekeeping and custom domain |
 
-The site is static: no trackers, no cookies, no third-party scripts. Fonts (Outfit, SIL Open Font License 1.1) and the official Google Play badges are self-hosted. The Wallmere feature image and icon on this site are composited from the official Wallmere app icon (the in-game castle art); they are not generative-AI assets.
+The site is static: no trackers, no cookies, no third-party scripts. Fonts (Outfit, SIL Open Font License 1.1) and the official Google Play badges are self-hosted. The Shrinkdown icon and feature image are reduced copies of its store art (script-drawn and in-game renders, no AI). The Wallmere feature image and icon on this site are composited from the official Wallmere app icon (the in-game castle art); they are not generative-AI assets.
 
 > ⚠️ The privacy policy and terms of use are **templates, not legal advice**. Have them reviewed by a lawyer before relying on them. Each legal page shows a small “template notice” box (`<div class="template-note">`); delete it after review.
 
@@ -56,6 +57,7 @@ Wallmere pages (`/wallmere/`, `/wallmere/privacy/`, `/wallmere/terms/`) were add
 | Privacy policy (Gumbloc) | https://harrylabsgames.com/gumbloc/privacy/ |
 | Privacy policy (Arena Aces) | https://harrylabsgames.com/arenaaces/privacy/ |
 | Privacy policy (Wallmere) | https://harrylabsgames.com/wallmere/privacy/ |
+| Privacy policy (Shrinkdown) | https://harrylabsgames.com/shrinkdown/privacy/ |
 | Website (Store listing contact details) | https://harrylabsgames.com |
 | app-ads.txt (crawled by AdMob) | https://harrylabsgames.com/app-ads.txt |
 
