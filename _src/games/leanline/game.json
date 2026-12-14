@@ -1,0 +1,18 @@
+{
+  "slug": "leanline",
+  "name": "Leanline",
+  "package": "com.harrylabsgames.leanline",
+  "status": "coming-soon",
+  "icon": "assets/games/leanline-icon.webp",
+  "feature": "assets/games/leanline-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "Arcade motorcycle racing: lean into every bend, pick your road at each fork, slipstream rivals and beat the clock.",
+    "es": "Carreras de motos arcade: inclínate en cada curva, elige tu camino en cada bifurcación, aprovecha el rebufo de los rivales y vence al reloj.",
+    "pt-br": "Corrida de moto arcade: incline em cada curva, escolha seu caminho em cada bifurcação, pegue o vácuo dos rivais e vença o relógio.",
+    "de": "Arcade-Motorradrennen: leg dich in jede Kurve, wähle an jeder Gabelung deinen Weg, nutze den Windschatten der Rivalen und schlage die Zeit."
+  }
+}
