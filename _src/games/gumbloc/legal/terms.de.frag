@@ -1,7 +1,7 @@
 <h1>Gumbloc – Nutzungsbedingungen</h1>
 <p class="meta">Gültig ab: November 2026 · Zuletzt aktualisiert: 2. Dezember 2026</p>
 
-<p>Diese Nutzungsbedingungen („Bedingungen“) regeln die Nutzung des Handyspiels <strong>Gumbloc</strong> („das Spiel“), das bei Google Play unter dem Entwicklernamen <strong>HarryLabs Games</strong> veröffentlicht wird. HarryLabs Games ist der Handelsname von Harenson Henao, Kolumbien („wir“). Mit dem Herunterladen, Installieren oder Nutzen des Spiels akzeptierst du diese Bedingungen. Wenn du nicht einverstanden bist, nutze das Spiel bitte nicht.</p>
+<p>Diese Nutzungsbedingungen („Bedingungen“) regeln die Nutzung des Handyspiels <strong>Gumbloc</strong> („das Spiel“), das bei Google Play unter dem Entwicklernamen <strong>HarryLabs Games</strong> veröffentlicht wird. Mit dem Herunterladen, Installieren oder Nutzen des Spiels akzeptierst du diese Bedingungen. Wenn du nicht einverstanden bist, nutze das Spiel bitte nicht.</p>
 
 <h2>1. Lizenz</h2>
 <p>Wir räumen dir eine persönliche, beschränkte, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz ein, das Spiel auf Android-Geräten, die dir gehören oder die du kontrollierst, für deine private, nicht kommerzielle Unterhaltung herunterzuladen, zu installieren und zu nutzen – gemäß diesen Bedingungen und den Nutzungsbedingungen von Google Play. Das Spiel wird lizenziert, nicht verkauft. Alle nicht ausdrücklich eingeräumten Rechte bleiben vorbehalten.</p>
@@ -42,7 +42,7 @@
 <p>Du kannst die Nutzung jederzeit durch Deinstallation beenden. Deine Lizenz endet automatisch, wenn du gegen diese Bedingungen verstößt. Die Abschnitte 3, 8, 9 und 11 gelten über die Beendigung hinaus.</p>
 
 <h2>11. Anwendbares Recht und Streitigkeiten</h2>
-<p>Für diese Bedingungen gilt das Recht der Republik Kolumbien unter Ausschluss seiner Kollisionsnormen. Zuständig sind die Gerichte Kolumbiens. Bist du Verbraucher, entzieht dir diese Rechtswahl nicht den Schutz der zwingenden Bestimmungen des Rechts deines Wohnsitzstaates, und du kannst auch die Gerichte deines Landes anrufen, soweit dieses Recht es erlaubt. Bitte schreib uns vor einem Verfahren, damit wir versuchen können, das Anliegen gütlich zu klären. Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<p>Für diese Bedingungen gilt das Recht des Wohnsitzstaates des in unserer <a href="../privacy/de.html">Datenschutzerklärung</a> genannten Verantwortlichen unter Ausschluss seiner Kollisionsnormen. Zuständig sind die Gerichte dieses Staates. Bist du Verbraucher, entzieht dir diese Rechtswahl nicht den Schutz der zwingenden Bestimmungen des Rechts deines Wohnsitzstaates, und du kannst auch die Gerichte deines Landes anrufen, soweit dieses Recht es erlaubt. Bitte schreib uns vor einem Verfahren, damit wir versuchen können, das Anliegen gütlich zu klären. Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 
 <h2>12. Änderungen</h2>
 <p>Wir können diese Bedingungen aktualisieren. Die neue Fassung wird auf dieser Seite mit neuem Datum veröffentlicht. Wenn du das Spiel nach Inkrafttreten der Änderungen weiter nutzt, akzeptierst du die aktualisierten Bedingungen.</p>

@@ -59,7 +59,7 @@
 <ul>
 <li><strong>Espaço Econômico Europeu, Reino Unido e Suíça (RGPD):</strong> o seu consentimento para armazenar ou acessar informações no seu dispositivo e para publicidade personalizada (art. 6.º, n.º 1, alínea a), do RGPD); o nosso interesse legítimo em financiar um jogo gratuito com anúncios não personalizados e em prevenir fraudes e manter o serviço seguro (art. 6.º, n.º 1, alínea f)).</li>
 <li><strong>Brasil (LGPD – Lei nº 13.709/2018):</strong> consentimento (art. 7.º, I) e interesse legítimo (art. 7.º, IX), conforme o caso.</li>
-<li><strong>Colômbia (Ley Estatutaria 1581 de 2012 e suas normas, Decreto 1074 de 2015):</strong> sua autorização prévia, expressa e informada, dada por meio da mensagem de consentimento e pelo uso do jogo depois de ser informado por esta política, que é a nossa política de tratamento de dados (“política de tratamiento de datos”).</li>
+<li><strong>Ley Estatutaria 1581 de 2012 e suas normas, Decreto 1074 de 2015):</strong> sua autorização prévia, expressa e informada, dada por meio da mensagem de consentimento e pelo uso do jogo depois de ser informado por esta política, que é a nossa política de tratamento de dados (“política de tratamiento de datos”).</li>
 </ul>
 
 <h2>7. Transferências internacionais</h2>
@@ -74,11 +74,11 @@
 <h2>10. Seus direitos</h2>
 <p>Conforme o país em que você mora, você tem o direito de acessar, retificar, atualizar, excluir, limitar ou se opor ao tratamento dos seus dados pessoais, à portabilidade, de retirar o consentimento a qualquer momento (sem afetar o tratamento anterior), de ser informado sobre como seus dados são usados e de apresentar reclamação a uma autoridade supervisora, por exemplo:</p>
 <ul>
-<li>Colômbia: Superintendencia de Industria y Comercio (SIC) – <a href="https://www.sic.gov.co">www.sic.gov.co</a></li>
+<li>Superintendencia de Industria y Comercio (SIC) – <a href="https://www.sic.gov.co">www.sic.gov.co</a></li>
 <li>Brasil: Autoridade Nacional de Proteção de Dados (ANPD) – <a href="https://www.gov.br/anpd">www.gov.br/anpd</a></li>
 <li>União Europeia / EEE: sua autoridade local de proteção de dados – <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_pt">lista de autoridades</a></li>
 </ul>
-<p>Como não conservamos os seus dados pessoais, a maioria dos pedidos sobre dados de publicidade é tratada pelo Google, por meio das ferramentas da seção 4. Você sempre pode escrever para <a href="mailto:support@harrylabsgames.com">support@harrylabsgames.com</a> e nós ajudaremos. Nos termos da lei colombiana, responderemos às consultas (“consultas”) em 10 dias úteis e às reclamações (“reclamos”) em 15 dias úteis, prorrogáveis conforme a Ley 1581 de 2012.</p>
+<p>Como não conservamos os seus dados pessoais, a maioria dos pedidos sobre dados de publicidade é tratada pelo Google, por meio das ferramentas da seção 4. Você sempre pode escrever para <a href="mailto:support@harrylabsgames.com">support@harrylabsgames.com</a> e nós ajudaremos. Conforme a Ley 1581 de 2012, responderemos às consultas (“consultas”) em 10 dias úteis e às reclamações (“reclamos”) em 15 dias úteis, prorrogáveis conforme a Ley 1581 de 2012.</p>
 
 <h2>11. Permissões do dispositivo</h2>
 <ul>

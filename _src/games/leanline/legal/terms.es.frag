@@ -1,7 +1,7 @@
 <h1>Leanline – Términos de uso</h1>
 <p class="meta">Fecha de entrada en vigor: diciembre de 2026 · Última actualización: diciembre de 2026</p>
 
-<p>Estos Términos de uso (“Términos”) rigen el uso del juego móvil <strong>Leanline</strong> (“el juego”), publicado como “Leanline: Carreras de Motos”, de <strong>HarryLabs Games</strong> y pensado para su distribución en Google Play. HarryLabs Games es el nombre comercial de Harenson Henao, Colombia (“nosotros”). Al descargar, instalar o usar el juego aceptas estos Términos. Si no estás de acuerdo, no uses el juego.</p>
+<p>Estos Términos de uso (“Términos”) rigen el uso del juego móvil <strong>Leanline</strong> (“el juego”), publicado como “Leanline: Carreras de Motos”, de <strong>HarryLabs Games</strong> y pensado para su distribución en Google Play. Al descargar, instalar o usar el juego aceptas estos Términos. Si no estás de acuerdo, no uses el juego.</p>
 
 <h2>1. Licencia</h2>
 <p>Te concedemos una licencia personal, limitada, no exclusiva, intransferible y revocable para descargar, instalar y usar el juego en dispositivos Android que sean de tu propiedad o estén bajo tu control, para tu entretenimiento privado y no comercial, de acuerdo con estos Términos y con los Términos del Servicio de Google Play. El juego se licencia, no se vende. Todos los derechos no concedidos expresamente quedan reservados.</p>
@@ -33,7 +33,7 @@
 <p>Tu progreso y tus ajustes se guardan solo en tu dispositivo. Pueden perderse si desinstalas el juego, limpias su almacenamiento o cambias de dispositivo. No podemos recuperarlos porque no guardamos una copia. Las compras únicas hechas con Google Play no se pierden: se restauran solas al abrir el juego con la misma cuenta de Google, o puedes usar “Restaurar compras” en Ajustes.</p>
 
 <h2>8. Exención de garantías</h2>
-<p>En la máxima medida permitida por la ley aplicable, el juego se ofrece “tal cual” y “según disponibilidad”, sin garantías de ningún tipo, expresas o implícitas, incluidas las de comerciabilidad, idoneidad para un fin particular, no infracción, o de que el juego será ininterrumpido o estará libre de errores. Nada en estos Términos excluye o limita una garantía o un derecho que no puedan excluirse o limitarse según la ley que te aplique, incluidas las leyes de protección al consumidor (por ejemplo, la Ley 1480 de 2011 – Estatuto del Consumidor en Colombia).</p>
+<p>En la máxima medida permitida por la ley aplicable, el juego se ofrece “tal cual” y “según disponibilidad”, sin garantías de ningún tipo, expresas o implícitas, incluidas las de comerciabilidad, idoneidad para un fin particular, no infracción, o de que el juego será ininterrumpido o estará libre de errores. Nada en estos Términos excluye o limita una garantía o un derecho que no puedan excluirse o limitarse según la ley que te aplique, incluidas las leyes de protección al consumidor.</p>
 
 <h2>9. Limitación de responsabilidad</h2>
 <p>En la máxima medida permitida por la ley aplicable, no seremos responsables de daños indirectos, incidentales, especiales, consecuentes o punitivos, ni de la pérdida de datos, progreso, beneficios o clientela, derivados del uso o de la imposibilidad de usar el juego. Como el juego se ofrece de forma gratuita, nuestra responsabilidad total por cualquier reclamación relacionada con el juego se limita a la cantidad que nos hayas pagado por él, si la hubiera. Estas limitaciones no aplican a la responsabilidad por dolo o culpa grave, por muerte o lesiones personales, ni a cualquier otra responsabilidad que la ley no permita limitar o excluir.</p>
@@ -42,7 +42,7 @@
 <p>Puedes dejar de usar el juego en cualquier momento desinstalándolo. Tu licencia termina automáticamente si incumples estos Términos. Las secciones 3, 8, 9 y 11 siguen aplicando después de la terminación.</p>
 
 <h2>11. Ley aplicable y controversias</h2>
-<p>Estos Términos se rigen por las leyes de la República de Colombia, sin consideración a sus normas de conflicto de leyes. Cualquier controversia se someterá a los jueces competentes de Colombia. Si eres consumidor, esta elección de ley no te priva de la protección de las disposiciones imperativas de la ley de tu país de residencia, y también puedes interponer acciones en los tribunales de tu país cuando esa ley lo permita. Antes de iniciar cualquier procedimiento, escríbenos para intentar resolver el asunto de forma amistosa.</p>
+<p>Estos Términos se rigen por las leyes del país de residencia del responsable del tratamiento identificado en nuestra <a href="../privacy/es.html">Política de privacidad</a>, sin consideración a sus normas de conflicto de leyes. Cualquier controversia se someterá a los jueces competentes de ese país. Si eres consumidor, esta elección de ley no te priva de la protección de las disposiciones imperativas de la ley de tu país de residencia, y también puedes interponer acciones en los tribunales de tu país cuando esa ley lo permita. Antes de iniciar cualquier procedimiento, escríbenos para intentar resolver el asunto de forma amistosa.</p>
 
 <h2>12. Cambios a estos Términos</h2>
 <p>Podemos actualizar estos Términos. La nueva versión se publicará en esta página con una nueva fecha. Si sigues usando el juego después de que los cambios entren en vigor, aceptas los Términos actualizados.</p>

@@ -1,7 +1,7 @@
 <h1>Wallmere – Termos de Uso</h1>
 <p class="meta">Data de entrada em vigor: dezembro de 2026 · Última atualização: dezembro de 2026</p>
 
-<p>Estes Termos de Uso (“Termos”) regem o uso do jogo para celular <strong>Wallmere</strong> (“o jogo”), publicado como “Wallmere: Tower Defense”, pela <strong>HarryLabs Games</strong> e destinado à distribuição no Google Play. HarryLabs Games é o nome comercial de Harenson Henao, Colômbia (“nós”). Ao baixar, instalar ou usar o jogo, você aceita estes Termos. Se não concordar, não use o jogo.</p>
+<p>Estes Termos de Uso (“Termos”) regem o uso do jogo para celular <strong>Wallmere</strong> (“o jogo”), publicado como “Wallmere: Tower Defense”, pela <strong>HarryLabs Games</strong> e destinado à distribuição no Google Play. Ao baixar, instalar ou usar o jogo, você aceita estes Termos. Se não concordar, não use o jogo.</p>
 
 <h2>1. Licença</h2>
 <p>Concedemos a você uma licença pessoal, limitada, não exclusiva, intransferível e revogável para baixar, instalar e usar o jogo em dispositivos Android que você possua ou controle, para o seu entretenimento privado e não comercial, de acordo com estes Termos e com os Termos de Serviço do Google Play. O jogo é licenciado, não vendido. Todos os direitos não concedidos expressamente ficam reservados.</p>
@@ -33,7 +33,7 @@
 <p>Seu progresso e suas configurações ficam armazenados apenas no seu dispositivo. Eles podem ser perdidos se você desinstalar o jogo, limpar o armazenamento ou trocar de dispositivo. Não podemos recuperá-los porque não guardamos uma cópia. As compras únicas feitas no Google Play não se perdem: são restauradas automaticamente quando você abre o jogo com a mesma conta do Google, ou você pode usar “Restaurar compras” em Ajustes.</p>
 
 <h2>8. Isenção de garantias</h2>
-<p>Na máxima extensão permitida pela lei aplicável, o jogo é fornecido “no estado em que se encontra” e “conforme a disponibilidade”, sem garantias de qualquer tipo, expressas ou implícitas, inclusive de comercialização, adequação a uma finalidade específica, não violação, ou de que o jogo será ininterrupto ou estará livre de erros. Nada nestes Termos exclui ou limita qualquer garantia ou direito que não possa ser excluído ou limitado pela lei que se aplica a você, inclusive as leis de proteção ao consumidor (por exemplo, a Ley 1480 de 2011 – Estatuto del Consumidor na Colômbia).</p>
+<p>Na máxima extensão permitida pela lei aplicável, o jogo é fornecido “no estado em que se encontra” e “conforme a disponibilidade”, sem garantias de qualquer tipo, expressas ou implícitas, inclusive de comercialização, adequação a uma finalidade específica, não violação, ou de que o jogo será ininterrupto ou estará livre de erros. Nada nestes Termos exclui ou limita qualquer garantia ou direito que não possa ser excluído ou limitado pela lei que se aplica a você, inclusive as leis de proteção ao consumidor.</p>
 
 <h2>9. Limitação de responsabilidade</h2>
 <p>Na máxima extensão permitida pela lei aplicável, não seremos responsáveis por quaisquer danos indiretos, incidentais, especiais, consequentes ou punitivos, nem por perda de dados, progresso, lucros ou clientela, decorrentes do uso ou da impossibilidade de usar o jogo. Como o jogo é oferecido gratuitamente, nossa responsabilidade total por qualquer reivindicação relacionada ao jogo limita-se ao valor que você nos tiver pago por ele, se houver. Essas limitações não se aplicam à responsabilidade por dolo ou culpa grave, por morte ou lesões pessoais, nem a qualquer outra responsabilidade que não possa ser limitada ou excluída por lei.</p>
@@ -42,7 +42,7 @@
 <p>Você pode parar de usar o jogo a qualquer momento desinstalando-o. Sua licença termina automaticamente se você violar estes Termos. As seções 3, 8, 9 e 11 continuam a se aplicar após o encerramento.</p>
 
 <h2>11. Lei aplicável e disputas</h2>
-<p>Estes Termos são regidos pelas leis da República da Colômbia, sem considerar as suas regras de conflito de leis. Qualquer disputa será submetida aos juízos competentes da Colômbia. Se você for consumidor, essa escolha de lei não o priva da proteção das disposições obrigatórias da lei do seu país de residência, e você também pode ajuizar ações nos tribunais do seu país quando essa lei o permitir. Antes de iniciar qualquer procedimento, escreva para nós para tentarmos resolver a questão de forma amigável.</p>
+<p>Estes Termos são regidos pelas leis do país de residência do controlador de dados identificado em nossa <a href="../privacy/pt-br.html">Política de Privacidade</a>, sem considerar as suas regras de conflito de leis. Qualquer disputa será submetida aos juízos competentes desse país. Se você for consumidor, essa escolha de lei não o priva da proteção das disposições obrigatórias da lei do seu país de residência, e você também pode ajuizar ações nos tribunais do seu país quando essa lei o permitir. Antes de iniciar qualquer procedimento, escreva para nós para tentarmos resolver a questão de forma amigável.</p>
 
 <h2>12. Alterações destes Termos</h2>
 <p>Podemos atualizar estes Termos. A nova versão será publicada nesta página com uma nova data. Se você continuar usando o jogo depois que as alterações entrarem em vigor, aceita os Termos atualizados.</p>

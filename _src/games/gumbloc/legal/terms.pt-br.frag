@@ -1,7 +1,7 @@
 <h1>Gumbloc – Termos de Uso</h1>
 <p class="meta">Data de vigência: novembro de 2026 · Última atualização: 2 de dezembro de 2026</p>
 
-<p>Estes Termos de Uso (“Termos”) regem o uso do jogo para celular <strong>Gumbloc</strong> (“o jogo”), publicado no Google Play com o nome de desenvolvedor <strong>HarryLabs Games</strong>. HarryLabs Games é o nome comercial de Harenson Henao, Colômbia (“nós”). Ao baixar, instalar ou usar o jogo, você aceita estes Termos. Se não concordar, não use o jogo.</p>
+<p>Estes Termos de Uso (“Termos”) regem o uso do jogo para celular <strong>Gumbloc</strong> (“o jogo”), publicado no Google Play com o nome de desenvolvedor <strong>HarryLabs Games</strong>. Ao baixar, instalar ou usar o jogo, você aceita estes Termos. Se não concordar, não use o jogo.</p>
 
 <h2>1. Licença</h2>
 <p>Concedemos a você uma licença pessoal, limitada, não exclusiva, intransferível e revogável para baixar, instalar e usar o jogo em dispositivos Android de sua propriedade ou sob seu controle, para entretenimento privado e não comercial, de acordo com estes Termos e com os Termos de Serviço do Google Play. O jogo é licenciado, não vendido. Todos os direitos não concedidos expressamente ficam reservados.</p>
@@ -42,7 +42,7 @@
 <p>Você pode parar de usar o jogo a qualquer momento desinstalando-o. Sua licença termina automaticamente se você descumprir estes Termos. As seções 3, 8, 9 e 11 continuam valendo após o encerramento.</p>
 
 <h2>11. Lei aplicável e disputas</h2>
-<p>Estes Termos são regidos pelas leis da República da Colômbia, sem considerar suas regras de conflito de leis. Qualquer disputa será submetida aos tribunais competentes da Colômbia. Se você for consumidor, esta escolha de lei não o priva da proteção das normas obrigatórias do seu país de residência, e você também pode recorrer aos tribunais do seu país quando essa lei permitir. Antes de iniciar qualquer processo, escreva para nós para tentarmos resolver a questão amigavelmente.</p>
+<p>Estes Termos são regidos pelas leis do país de residência do controlador de dados identificado em nossa <a href="../privacy/pt-br.html">Política de Privacidade</a>, sem considerar suas regras de conflito de leis. Qualquer disputa será submetida aos tribunais competentes desse país. Se você for consumidor, esta escolha de lei não o priva da proteção das normas obrigatórias do seu país de residência, e você também pode recorrer aos tribunais do seu país quando essa lei permitir. Antes de iniciar qualquer processo, escreva para nós para tentarmos resolver a questão amigavelmente.</p>
 
 <h2>12. Alterações destes Termos</h2>
 <p>Podemos atualizar estes Termos. A nova versão será publicada nesta página com uma nova data. Se você continuar usando o jogo depois que as alterações entrarem em vigor, aceita os Termos atualizados.</p>

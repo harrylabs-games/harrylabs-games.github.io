@@ -1,7 +1,7 @@
 <h1>Tubiluz – Términos de uso</h1>
 <p class="meta">Fecha de entrada en vigor: noviembre de 2026 · Última actualización: noviembre de 2026</p>
 
-<p>Estos Términos de uso (“Términos”) regulan el uso del juego móvil <strong>Tubiluz</strong> (“el juego”), publicado en Google Play bajo el nombre de desarrollador <strong>HarryLabs Games</strong>. HarryLabs Games es el nombre comercial de Harenson Henao, Colombia (“nosotros”). Al descargar, instalar o usar el juego aceptas estos Términos. Si no estás de acuerdo, no uses el juego.</p>
+<p>Estos Términos de uso (“Términos”) regulan el uso del juego móvil <strong>Tubiluz</strong> (“el juego”), publicado en Google Play bajo el nombre de desarrollador <strong>HarryLabs Games</strong>. Al descargar, instalar o usar el juego aceptas estos Términos. Si no estás de acuerdo, no uses el juego.</p>
 
 <h2>1. Licencia</h2>
 <p>Te otorgamos una licencia personal, limitada, no exclusiva, intransferible y revocable para descargar, instalar y usar el juego en dispositivos Android de tu propiedad o bajo tu control, para tu entretenimiento privado y no comercial, conforme a estos Términos y a las Condiciones de Servicio de Google Play. El juego se licencia, no se vende. Nos reservamos todos los derechos no otorgados expresamente.</p>
@@ -32,7 +32,7 @@
 <p>Tu progreso y tus ajustes se guardan solo en tu dispositivo. Pueden perderse si desinstalas el juego, borras su almacenamiento o cambias de dispositivo. No podemos recuperarlos porque no guardamos una copia.</p>
 
 <h2>8. Exclusión de garantías</h2>
-<p>En la máxima medida permitida por la ley aplicable, el juego se ofrece “tal cual” y “según disponibilidad”, sin garantías de ningún tipo, expresas o implícitas, incluidas las de comerciabilidad, idoneidad para un fin determinado, no infracción o funcionamiento ininterrumpido o libre de errores. Nada en estos Términos excluye ni limita garantías o derechos que no puedan excluirse o limitarse según la ley que te aplique, incluidas las normas de protección al consumidor (por ejemplo, la Ley 1480 de 2011 – Estatuto del Consumidor en Colombia).</p>
+<p>En la máxima medida permitida por la ley aplicable, el juego se ofrece “tal cual” y “según disponibilidad”, sin garantías de ningún tipo, expresas o implícitas, incluidas las de comerciabilidad, idoneidad para un fin determinado, no infracción o funcionamiento ininterrumpido o libre de errores. Nada en estos Términos excluye ni limita garantías o derechos que no puedan excluirse o limitarse según la ley que te aplique, incluidas las normas de protección al consumidor.</p>
 
 <h2>9. Limitación de responsabilidad</h2>
 <p>En la máxima medida permitida por la ley aplicable, no seremos responsables por daños indirectos, incidentales, especiales, consecuenciales o punitivos, ni por pérdida de datos, progreso, ganancias o reputación, derivados del uso o la imposibilidad de usar el juego. Como el juego se ofrece gratis, nuestra responsabilidad total por cualquier reclamación relacionada con él se limita a lo que nos hayas pagado por él, si pagaste algo. Estas limitaciones no aplican a la responsabilidad por dolo o culpa grave, por muerte o lesiones personales, ni a ninguna otra responsabilidad que la ley no permita limitar o excluir.</p>
@@ -41,7 +41,7 @@
 <p>Puedes dejar de usar el juego en cualquier momento desinstalándolo. Tu licencia termina automáticamente si incumples estos Términos. Las secciones 3, 8, 9 y 11 siguen aplicando después de la terminación.</p>
 
 <h2>11. Ley aplicable y controversias</h2>
-<p>Estos Términos se rigen por las leyes de la República de Colombia, sin aplicar sus normas sobre conflicto de leyes. Cualquier controversia se someterá a los jueces competentes de Colombia. Si eres consumidor, esta elección de ley no te priva de la protección de las normas imperativas de la ley de tu país de residencia, y también puedes acudir a los tribunales de tu país cuando esa ley lo permita. Antes de iniciar cualquier proceso, escríbenos para intentar resolver el asunto de forma amistosa.</p>
+<p>Estos Términos se rigen por las leyes del país de residencia del responsable del tratamiento identificado en nuestra <a href="../privacy/es.html">Política de privacidad</a>, sin aplicar sus normas sobre conflicto de leyes. Cualquier controversia se someterá a los jueces competentes de ese país. Si eres consumidor, esta elección de ley no te priva de la protección de las normas imperativas de la ley de tu país de residencia, y también puedes acudir a los tribunales de tu país cuando esa ley lo permita. Antes de iniciar cualquier proceso, escríbenos para intentar resolver el asunto de forma amistosa.</p>
 
 <h2>12. Cambios a estos Términos</h2>
 <p>Podemos actualizar estos Términos. La nueva versión se publicará en esta página con una nueva fecha. Si sigues usando el juego después de que los cambios entren en vigor, aceptas los Términos actualizados.</p>

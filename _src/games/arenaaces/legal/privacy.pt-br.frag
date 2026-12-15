@@ -60,7 +60,7 @@
 <ul>
 <li><strong>Brasil (LGPD – Lei nº 13.709/2018):</strong> consentimento (art. 7º, I) para publicidade personalizada, quando aplicável, e legítimo interesse (art. 7º, IX) para financiar um jogo gratuito com anúncios não personalizados e para prevenir fraudes e manter a segurança.</li>
 <li><strong>Espaço Econômico Europeu, Reino Unido e Suíça (GDPR):</strong> consentimento (art. 6(1)(a)) e legítimo interesse (art. 6(1)(f)), nos mesmos termos.</li>
-<li><strong>Colômbia (Lei 1581 de 2012):</strong> sua autorização prévia, expressa e informada.</li>
+<li><strong>Lei 1581 de 2012):</strong> sua autorização prévia, expressa e informada.</li>
 </ul>
 
 <h2>7. Transferências internacionais</h2>
@@ -76,7 +76,7 @@
 <p>Conforme a LGPD (art. 18) e outras leis aplicáveis, você tem direito à confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, informação sobre compartilhamento, revogação do consentimento a qualquer momento e oposição, além de peticionar à autoridade competente:</p>
 <ul>
 <li>Brasil: Autoridade Nacional de Proteção de Dados (ANPD) – <a href="https://www.gov.br/anpd">www.gov.br/anpd</a></li>
-<li>Colômbia: Superintendencia de Industria y Comercio (SIC) – <a href="https://www.sic.gov.co">www.sic.gov.co</a></li>
+<li>Superintendencia de Industria y Comercio (SIC) – <a href="https://www.sic.gov.co">www.sic.gov.co</a></li>
 <li>União Europeia / EEE: sua autoridade local de proteção de dados – <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_pt">lista de autoridades</a></li>
 </ul>
 <p>Como não guardamos seus dados, a maioria das solicitações sobre dados de publicidade é atendida pelo Google, pelas ferramentas da seção 4. Você sempre pode escrever para <a href="mailto:support@harrylabsgames.com">support@harrylabsgames.com</a> e ajudaremos.</p>
