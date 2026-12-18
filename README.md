@@ -20,7 +20,6 @@ The home page presents the studio and its games. Legal documents, `app-ads.txt` 
 
 The site is static: no trackers, no cookies, no third-party scripts. Fonts (Outfit, SIL Open Font License 1.1) and the official Google Play badges are self-hosted. The Shrinkdown icon and feature image are reduced copies of its store art (script-drawn and in-game renders, no AI). The Wallmere feature image and icon on this site are composited from the official Wallmere app icon (the in-game castle art); they are not generative-AI assets.
 
-> ⚠️ The privacy policy and terms of use are **templates, not legal advice**. Have them reviewed by a lawyer before relying on them. Each legal page shows a small “template notice” box (`<div class="template-note">`); delete it after review.
 
 ## Generated pages (do not hand-edit the HTML)
 

@@ -217,7 +217,7 @@ class Site:
         langs_line = " · ".join(
             f"<strong>{l['name']}</strong>" if l["code"] == lang
             else f'<a href="{l["file"]}" hreflang="{l["legal_hreflang"]}">{l["name"]}</a>' for l in self.langs)
-        main = render("legal", langs_line=langs_line, template_note=i["template_note"], legal_body=body,
+        main = render("legal", langs_line=langs_line, legal_body=body,
                       other_kind=other, file=f, other_label=i[other], name=g["name"])
         heading = f"{g['name']} – {i[kind]}"
         head = self.alternates(f"{g['slug']}/{kind}/", lang, False, False)
