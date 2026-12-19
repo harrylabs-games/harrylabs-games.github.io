@@ -7,7 +7,7 @@ The home page presents the studio and its games. Legal documents, `app-ads.txt` 
 | Path | Role |
 |---|---|
 | `/`, `/es.html`, `/pt-br.html`, `/de.html` | Studio home (English, Spanish, Portuguese, German) |
-| `/tubiluz/`, `/gumbloc/`, `/arenaaces/`, `/wallmere/`, `/shrinkdown/`, `/leanline/` (and `es.html`, `pt-br.html`, `de.html`) | Game pages with one feature image and legal links |
+| `/tubiluz/`, `/gumbloc/`, `/arenaaces/`, `/wallmere/`, `/shrinkdown/`, `/leanline/`, `/topsytenants/` (and `es.html`, `pt-br.html`, `de.html`) | Game pages with one feature image and legal links |
 | `/tubiluz/privacy/` (+ `es.html`, `pt-br.html`, `de.html`) | Tubiluz privacy policy (Play Console and in-app link) |
 | `/tubiluz/terms/` (+ `es.html`, `pt-br.html`, `de.html`) | Tubiluz terms of use |
 | `/gumbloc/privacy/`, `/gumbloc/terms/` (same 4 languages) | Gumbloc legal pages |
@@ -15,6 +15,7 @@ The home page presents the studio and its games. Legal documents, `app-ads.txt` 
 | `/wallmere/privacy/`, `/wallmere/terms/` (same 4 languages) | Wallmere legal pages |
 | `/shrinkdown/privacy/`, `/shrinkdown/terms/` (same 4 languages) | Shrinkdown legal pages |
 | `/leanline/privacy/`, `/leanline/terms/` (same 4 languages) | Leanline legal pages |
+| `/topsytenants/privacy/`, `/topsytenants/terms/` (same 4 languages) | Topsy Tenants legal pages |
 | `/app-ads.txt` | Required by AdMob at the domain root |
 | `/404.html`, `/robots.txt`, `/CNAME` | Housekeeping and custom domain |
 
@@ -59,6 +60,7 @@ Wallmere pages (`/wallmere/`, `/wallmere/privacy/`, `/wallmere/terms/`) were add
 | Privacy policy (Wallmere) | https://harrylabsgames.com/wallmere/privacy/ |
 | Privacy policy (Shrinkdown) | https://harrylabsgames.com/shrinkdown/privacy/ |
 | Privacy policy (Leanline) | https://harrylabsgames.com/leanline/privacy/ |
+| Privacy policy (Topsy Tenants) | https://harrylabsgames.com/topsytenants/privacy/ |
 | Website (Store listing contact details) | https://harrylabsgames.com |
 | app-ads.txt (crawled by AdMob) | https://harrylabsgames.com/app-ads.txt |
 
