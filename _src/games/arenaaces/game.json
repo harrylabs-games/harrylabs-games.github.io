@@ -2,7 +2,8 @@
   "slug": "arenaaces",
   "name": "Arena Aces",
   "package": "com.harrylabsgames.arenaaces",
-  "status": "coming-soon",
+  "status": "available",
+  "play_url": "https://play.google.com/store/apps/details?id=com.harrylabsgames.arenaaces",
   "icon": "assets/games/arenaaces-icon.webp",
   "feature": "assets/games/arenaaces-feature.webp",
   "feature_size": [
