@@ -1,0 +1,18 @@
+{
+  "slug": "seedtide",
+  "name": "Seedtide",
+  "package": "com.harrylabsgames.seedtide",
+  "status": "coming-soon",
+  "icon": "assets/games/seedtide-icon.webp",
+  "feature": "assets/games/seedtide-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "Farm a tiny island where the tide rewinds time. Plant high, wall off the sea.",
+    "es": "Cultiva una isla donde la marea rebobina el tiempo. Siembra alto, frena el mar.",
+    "pt-br": "Cultive uma ilha onde a maré rebobina o tempo. Plante no alto e segure o mar.",
+    "de": "Inselfarm, auf der die Flut die Zeit zurückspult. Pflanze hoch, bau Deiche."
+  }
+}
