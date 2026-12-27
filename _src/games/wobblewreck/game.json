@@ -1,0 +1,18 @@
+{
+  "slug": "wobblewreck",
+  "name": "Wobblewreck",
+  "package": "com.harrylabsgames.wobblewreck",
+  "status": "coming-soon",
+  "icon": "assets/games/wobblewreck-icon.webp",
+  "feature": "assets/games/wobblewreck-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "Push buildings in time with their sway until they fall right in the zone.",
+    "es": "Empuja cada edificio al ritmo de su vaivén hasta que caiga justo en la zona.",
+    "pt-br": "Empurre cada prédio no ritmo do balanço até ele cair bem dentro da área.",
+    "de": "Schubs Gebäude im Takt ihres Schwankens, bis sie genau in die Zone fallen."
+  }
+}
