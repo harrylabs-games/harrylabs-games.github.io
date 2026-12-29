@@ -2,7 +2,8 @@
   "slug": "shrinkdown",
   "name": "Shrinkdown",
   "package": "com.harrylabsgames.shrinkdown",
-  "status": "coming-soon",
+  "status": "available",
+  "play_url": "https://play.google.com/store/apps/details?id=com.harrylabsgames.shrinkdown",
   "icon": "assets/games/shrinkdown-icon.webp",
   "feature": "assets/games/shrinkdown-feature.webp",
   "feature_size": [
