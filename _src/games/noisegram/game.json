@@ -1,0 +1,18 @@
+{
+  "slug": "noisegram",
+  "name": "Noisegram",
+  "package": "com.harrylabsgames.noisegram",
+  "status": "coming-soon",
+  "icon": "assets/games/noisegram-icon.webp",
+  "feature": "assets/games/noisegram-feature.webp",
+  "feature_size": [
+    1024,
+    500
+  ],
+  "tagline": {
+    "en": "Nonogram puzzles from deep space. The clues arrive full of static, and some lie.",
+    "es": "Nonogramas que llegan del espacio. Las pistas traen estática y algunas mienten.",
+    "pt-br": "Nonogramas que chegam do espaço. As pistas vêm com estática, e algumas mentem.",
+    "de": "Nonogramme aus dem All. Die Hinweise kommen voller Rauschen, und manche lügen."
+  }
+}
