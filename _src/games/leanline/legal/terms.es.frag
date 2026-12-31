@@ -1,5 +1,5 @@
 <h1>Leanline – Términos de uso</h1>
-<p class="meta">Fecha de entrada en vigor: diciembre de 2026 · Última actualización: diciembre de 2026</p>
+<p class="meta">Fecha de entrada en vigor: diciembre de 2026 · Última actualización: 30 de diciembre de 2026</p>
 
 <p>Estos Términos de uso (“Términos”) rigen el uso del juego móvil <strong>Leanline</strong> (“el juego”), publicado como “Leanline: Carreras de Motos”, de <strong>HarryLabs Games</strong> y pensado para su distribución en Google Play. Al descargar, instalar o usar el juego aceptas estos Términos. Si no estás de acuerdo, no uses el juego.</p>
 
@@ -30,7 +30,7 @@
 <p>Podemos actualizar, cambiar, suspender o dejar de ofrecer el juego o cualquiera de sus funciones en cualquier momento, por ejemplo para corregir errores, ajustar la dificultad o cumplir requisitos de la tienda o legales. Algunas actualizaciones pueden ser necesarias para seguir usando el juego. No garantizamos que el juego esté disponible en todos los dispositivos, en todos los países ni en todo momento.</p>
 
 <h2>7. Tus datos en el dispositivo</h2>
-<p>Tu progreso y tus ajustes se guardan solo en tu dispositivo. Pueden perderse si desinstalas el juego, limpias su almacenamiento o cambias de dispositivo. No podemos recuperarlos porque no guardamos una copia. Las compras únicas hechas con Google Play no se pierden: se restauran solas al abrir el juego con la misma cuenta de Google, o puedes usar “Restaurar compras” en Ajustes.</p>
+<p>Tu progreso y tus ajustes se guardan en tu dispositivo. Si inicias sesión en Google Play Juegos, también se guarda una copia de tu progreso en tu cuenta de Google, y el juego puede recuperarla si lo reinstalas o cambias de dispositivo. Sin esa sesión, tu progreso puede perderse si desinstalas el juego, limpias su almacenamiento o cambias de dispositivo. Los ajustes no se copian. Nosotros no guardamos ninguna copia y no podemos recuperar tu progreso. Las compras únicas hechas con Google Play no se pierden: se restauran solas al abrir el juego con la misma cuenta de Google, o puedes usar “Restaurar compras” en Ajustes.</p>
 
 <h2>8. Exención de garantías</h2>
 <p>En la máxima medida permitida por la ley aplicable, el juego se ofrece “tal cual” y “según disponibilidad”, sin garantías de ningún tipo, expresas o implícitas, incluidas las de comerciabilidad, idoneidad para un fin particular, no infracción, o de que el juego será ininterrumpido o estará libre de errores. Nada en estos Términos excluye o limita una garantía o un derecho que no puedan excluirse o limitarse según la ley que te aplique, incluidas las leyes de protección al consumidor.</p>

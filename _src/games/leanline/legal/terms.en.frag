@@ -1,5 +1,5 @@
 <h1>Leanline – Terms of Use</h1>
-<p class="meta">Effective date: December 2026 · Last updated: December 2026</p>
+<p class="meta">Effective date: December 2026 · Last updated: December 30, 2026</p>
 
 <p>These Terms of Use (“Terms”) govern your use of the mobile game <strong>Leanline</strong> (“the game”), listed as “Leanline: Motorcycle Racing”, published by <strong>HarryLabs Games</strong> and intended for distribution on Google Play. By downloading, installing or using the game you accept these Terms. If you do not agree, do not use the game.</p>
 
@@ -30,7 +30,7 @@
 <p>We may update, change, suspend or discontinue the game or any of its features at any time, for example to fix errors, adjust difficulty or comply with store or legal requirements. Some updates may be needed to keep using the game. We do not guarantee that the game will be available on every device, in every country or at all times.</p>
 
 <h2>7. Your data on the device</h2>
-<p>Your progress and settings are stored only on your device. They can be lost if you uninstall the game, clear its storage or change devices. We cannot recover them because we do not keep a copy. One-time purchases made with Google Play are not lost: they are restored automatically when you open the game with the same Google account, or you can use “Restore purchases” in Settings.</p>
+<p>Your progress and settings are stored on your device. If you sign in to Google Play Games, a copy of your progress is also saved to your Google account, and the game can restore it if you reinstall it or change devices. If you are not signed in, your progress can be lost if you uninstall the game, clear its storage or change devices. Settings are not copied. We do not keep any copy and cannot recover your progress. One-time purchases made with Google Play are not lost: they are restored automatically when you open the game with the same Google account, or you can use “Restore purchases” in Settings.</p>
 
 <h2>8. Disclaimer</h2>
 <p>To the maximum extent permitted by applicable law, the game is provided “as is” and “as available”, without warranties of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, non-infringement, or that the game will be uninterrupted or free of errors. Nothing in these Terms excludes or limits any warranty or right that cannot be excluded or limited under the law that applies to you, including consumer protection laws.</p>
